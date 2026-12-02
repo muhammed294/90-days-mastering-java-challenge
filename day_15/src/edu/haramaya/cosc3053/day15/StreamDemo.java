@@ -1,5 +1,6 @@
 package edu.haramaya.cosc3053.day15;
 
+import java.util.Comparator;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -20,13 +21,27 @@ public class StreamDemo {
                 .average()
                 .orElse(0.0);
 
-        List<String> names = roster.stream()
-                .map(Student::name)
-                .sorted()
-                .collect(Collectors.toList());
-
         System.out.printf("CS Average GPA: %.2f%n", avgGpa);
-        System.out.println(names);
 
+        // 1. filter + map + collect: names of CS students
+        List<String> csNames = roster.stream()
+                .filter(s -> s.dept().equals("CS"))
+                .map(Student::name)
+                .collect(Collectors.toList());
+        System.out.println("CS Student Names: " + csNames);
+
+        // 2. sorted + map + collect: names by GPA, highest first
+        List<String> byGpa = roster.stream()
+                .sorted(Comparator.comparingDouble(Student::gpa).reversed())
+                .map(Student::name)
+                .collect(Collectors.toList());
+        System.out.println("By GPA (high to low): " + byGpa);
+
+        // 3. Laziness: no terminal operation, so the filter never runs
+        roster.stream().filter(s -> {
+            System.out.println("Checking " + s.name());
+            return true;
+        });
+        System.out.println("Lazy pipeline: nothing was checked above.");
     }
 }
