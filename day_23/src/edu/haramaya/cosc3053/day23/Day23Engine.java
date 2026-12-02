@@ -29,6 +29,8 @@ public class Day23Engine {
     }
 
     public static void main(String[] args) {
+        System.out.println("=== DAY 23: TRY-WITH-RESOURCES & AUTOCLOSEABLE RESOURCE SAFETY ===");
+        
         // TODO 23.1: Initialize core components for Try-With-Resources & AutoCloseable Resource Safety
         ManagedResource first = new ManagedResource("db-connection");
         ManagedResource second = new ManagedResource("file-handle");
@@ -51,7 +53,6 @@ public class Day23Engine {
         }
 
         // TODO 23.3: Output confirmation results
-        System.out.println("=== DAY 23: TRY-WITH-RESOURCES & AUTOCLOSEABLE RESOURCE SAFETY ===");
         System.out.println("Execution Completed Successfully.");
     }
 }
