@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a27874c5-c41e-4c2a-b39f-d0cc027eabeb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_26/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/src/main/java/edu/haramaya/cosc3053/day_26/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/src/main/resources/edu/haramaya/cosc3053/day_26/hello-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_26/src/main/resources/edu/haramaya/cosc3053/day_26/hello-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/day_27.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/edu/haramaya/cosc3053/day27/Day27Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_28/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/day_28.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_28/src/edu/haramaya/cosc3053/day28/Day28Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/day_29.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_29/src/edu/haramaya/cosc3053/day29/Day29Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/day_30.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/src/edu/haramaya/cosc3053/day30/Day30Engine.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3Mun2NP3dBDILtw6WXtRDjk6B1C" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a27874c5-c41e-4c2a-b39f-d0cc027eabeb" name="Changes" comment="" />
+      <created>1796209118315</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796209118315</updated>
+    </task>
+    <servers />
+  </component>
+</project>
