@@ -5,14 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d2a4813-4d51-47c2-bdcb-553dc850122e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day_25.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/edu/haramaya/cosc3053/day25/Day25Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../day_26/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_26/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/day_26.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/src/edu/haramaya/cosc3053/day26/Day26Engine.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
