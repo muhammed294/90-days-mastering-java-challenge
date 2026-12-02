@@ -19,5 +19,14 @@ public class ModernJavaDemo {
     public static void main(String[] args) {
         Shape circle = new Circle(5.0);
         System.out.printf("Circle Area: %.2f%n", calculateArea(circle));
+
+        // 1. The other case of the switch
+        Shape rectangle = new Rectangle(4.0, 3.0);
+        System.out.printf("Rectangle Area: %.2f%n", calculateArea(rectangle));
+
+        // 2. Methods that the record generates for free
+        System.out.println("toString: " + circle);
+        System.out.println("equals: " + new Circle(5.0).equals(new Circle(5.0)));
+        System.out.println("Accessor: " + new Rectangle(4.0, 3.0).length());
     }
 }
