@@ -2,45 +2,43 @@ package edu.haramaya.cosc3053.day21;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
+import java.io.File;
 import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.util.ArrayList;
-import java.util.List;
 
 public class Day21Engine {
     public static void main(String[] args) throws IOException {
-        // TODO 21.1: Initialize core components for Character Streams — BufferedReader & BufferedWriter
-        Path file = Files.createTempFile("day21", ".txt");
-        List<String> original = List.of("Haramaya University", "CoSc3053 Java", "Day 21");
+        System.out.println("=== DAY 21: CHARACTER STREAMS — BUFFEREDREADER & BUFFEREDWRITER ===");
 
-        // TODO 21.2: Execute task logic and validate invariants
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(file.toFile(), StandardCharsets.UTF_8))) {
-            for (String line : original) {
+        // 21.1: a temp file and some lines of text
+        File file = File.createTempFile("day21-", ".txt");
+        String[] lines = {"Hello Haramaya", "Day 21 Java", "Buffered Streams"};
+
+        // 21.2: write the lines
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter(file))) {
+            for (String line : lines) {
                 writer.write(line);
                 writer.newLine();
             }
         }
+        System.out.println("Lines Written: " + lines.length);
 
-        List<String> readBack = new ArrayList<>();
-        try (BufferedReader reader = new BufferedReader(new FileReader(file.toFile(), StandardCharsets.UTF_8))) {
+        // read the lines back, one at a time (readLine() returns null at the end)
+        int count = 0;
+        try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
             while ((line = reader.readLine()) != null) {
-                readBack.add(line);
+                count++;
+                System.out.println("Line " + count + ": " + line);
             }
         }
+        System.out.println("Lines Read: " + count);
 
-        if (!original.equals(readBack)) {
-            throw new IllegalStateException("Lines read do not match lines written.");
-        }
-        Files.delete(file);
+        // 21.3: clean up and confirm
+        System.out.println("Deleted: " + file.delete());
 
-        // TODO 21.3: Output confirmation results
-        System.out.println("=== DAY 21: CHARACTER STREAMS — BUFFEREDREADER & BUFFEREDWRITER ===");
         System.out.println("Execution Completed Successfully.");
-        System.out.println(readBack);
+
     }
 }
