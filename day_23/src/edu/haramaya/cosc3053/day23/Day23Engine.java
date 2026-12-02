@@ -2,57 +2,38 @@ package edu.haramaya.cosc3053.day23;
 
 public class Day23Engine {
 
-    // TODO 23.1: core component, a resource that can be closed automatically
-    static class ManagedResource implements AutoCloseable {
+    // 23.1: a resource that reports when it is opened and closed
+    static class Resource implements AutoCloseable {
         private final String name;
-        private boolean closed = false;
 
-        ManagedResource(String name) {
+        Resource(String name) {
             this.name = name;
-        }
-
-        void use() {
-            if (closed) {
-                throw new IllegalStateException(name + " is already closed.");
-            }
-        }
-
-        boolean isClosed() {
-            return closed;
+            System.out.println("Opened " + name);
         }
 
         @Override
         public void close() {
-            System.out.println(name + " closed");
-            closed = true;
+            System.out.println("Closed " + name);
         }
     }
 
     public static void main(String[] args) {
         System.out.println("=== DAY 23: TRY-WITH-RESOURCES & AUTOCLOSEABLE RESOURCE SAFETY ===");
 
-        // TODO 23.1: Initialize core components for Try-With-Resources & AutoCloseable Resource Safety
-        ManagedResource first = new ManagedResource("db-connection");
-        ManagedResource second = new ManagedResource("file-handle");
-
-        // TODO 23.2: Execute task logic and validate invariants
-        try (first) {
-            first.use();
-        }
-        if (!first.isClosed()) {
-            throw new IllegalStateException("First resource was not closed.");
+        // 23.2: normal run with two resources
+        System.out.println("--- Normal run ---");
+        try (Resource a = new Resource("A"); Resource b = new Resource("B")) {
+            System.out.println("Working...");
         }
 
-        try (second) {
-            throw new IllegalStateException("Simulated failure");
+        // 23.2: run where the body throws an exception
+        System.out.println("--- Run with an exception ---");
+        try (Resource c = new Resource("C")) {
+            throw new IllegalStateException("Something failed");
         } catch (IllegalStateException e) {
-            // expected: the error was thrown on purpose
+            System.out.println("Caught: " + e.getMessage());
         }
-        if (!second.isClosed()) {
-            throw new IllegalStateException("Second resource was not closed after an error.");
-        }
-
-        // TODO 23.3: Output confirmation results
         System.out.println("Execution Completed Successfully.");
+
     }
 }
