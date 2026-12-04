@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.haramaya.cosc3053.day_32.Day32Controller">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Name (the two fields share one property)"/>
+    <TextField fx:id="nameField"/>
+    <TextField fx:id="mirrorField"/>
+    <Label fx:id="greetingLabel"/>
+
+    <Slider fx:id="gpaSlider" min="0" max="4" majorTickUnit="0.5" minorTickCount="0"
+            snapToTicks="true" showTickMarks="true" showTickLabels="true"/>
+    <Label fx:id="gpaLabel"/>
+
+    <Button text="Unbind greeting" onAction="#onUnbind"/>
+</VBox>
