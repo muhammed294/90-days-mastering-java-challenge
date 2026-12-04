@@ -5,29 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="97c835f8-1d18-4078-86f0-86580b66bce5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day_28.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/edu/haramaya/cosc3053/day28/Day28Engine.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../day_29/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_29/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/day_29.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_29/src/edu/haramaya/cosc3053/day29/Day29Engine.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/day_30.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../day_30/src/edu/haramaya/cosc3053/day30/Day30Engine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_26/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_26/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_27/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_27/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../day_30/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../day_30/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,16 +33,16 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.HelloApplication.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.HelloApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
