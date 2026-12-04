@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.haramaya.cosc3053.day_31.HelloController">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Student Roster"/>
+    <ComboBox fx:id="deptCombo" promptText="Filter by department" onAction="#onDeptSelected"/>
+
+    <HBox spacing="10">
+        <TableView fx:id="table" prefWidth="320" prefHeight="200">
+            <columns>
+                <TableColumn fx:id="nameColumn" text="Name" prefWidth="120"/>
+                <TableColumn fx:id="deptColumn" text="Dept" prefWidth="80"/>
+                <TableColumn fx:id="gpaColumn" text="GPA" prefWidth="80"/>
+            </columns>
+        </TableView>
+        <ListView fx:id="nameList" prefWidth="140" prefHeight="200"/>
+    </HBox>
+
+    <Label fx:id="countLabel"/>
+</VBox>
