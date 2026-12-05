@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="edu.haramaya.cosc3053.day_34.Day34Controller">
+
+    <top>
+        <MenuBar fx:id="menuBar">
+            <menus>
+                <Menu text="File">
+                    <items>
+                        <MenuItem fx:id="newItem" text="New" onAction="#onNew"/>
+                        <SeparatorMenuItem/>
+                        <MenuItem fx:id="exitItem" text="Exit" onAction="#onExit"/>
+                    </items>
+                </Menu>
+                <Menu text="Edit">
+                    <items>
+                        <MenuItem text="Insert Date" onAction="#onInsertDate"/>
+                        <MenuItem text="Select All" onAction="#onSelectAll"/>
+                        <MenuItem text="Clear" onAction="#onClear"/>
+                    </items>
+                </Menu>
+                <Menu text="View">
+                    <items>
+                        <CheckMenuItem fx:id="wrapItem" text="Word Wrap"/>
+                    </items>
+                </Menu>
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="About" onAction="#onAbout"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+
+    <center>
+        <TextArea fx:id="editor" promptText="Type here. Right-click for the context menu.">
+            <contextMenu>
+                <ContextMenu>
+                    <items>
+                        <MenuItem text="Insert Date" onAction="#onInsertDate"/>
+                        <MenuItem text="Clear" onAction="#onClear"/>
+                    </items>
+                </ContextMenu>
+            </contextMenu>
+        </TextArea>
+    </center>
+
+    <bottom>
+        <Label fx:id="statusLabel" text="Ready">
+            <padding>
+                <Insets top="6" right="10" bottom="6" left="10"/>
+            </padding>
+        </Label>
+    </bottom>
+</BorderPane>
