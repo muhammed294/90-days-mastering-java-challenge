@@ -1,0 +1,89 @@
+/* Day 36 stylesheet */
+
+/* the window background */
+.root-box {
+    -fx-background-color: #f5f7fa;
+}
+
+/* class selector: the title */
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a237e;
+}
+
+/* type selector (default style class of a TextField) and its pseudo-class */
+.text-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #b0bec5;
+    -fx-padding: 6 10 6 10;
+}
+.text-field:focused {
+    -fx-border-color: #3949ab;
+    -fx-border-width: 2;
+}
+/* this rule comes AFTER :focused, so it wins when both apply */
+.text-field.field-error {
+    -fx-border-color: #c62828;
+    -fx-border-width: 2;
+}
+
+/* buttons */
+.button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16 8 16;
+}
+.primary {
+    -fx-background-color: #3949ab;
+    -fx-text-fill: white;
+}
+.primary:hover {
+    -fx-background-color: #5c6bc0;
+}
+.primary:pressed {
+    -fx-background-color: #1a237e;
+}
+.secondary {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #263238;
+}
+.secondary:hover {
+    -fx-background-color: #cfd8dc;
+}
+.button:disabled {
+    -fx-background-color: #bdbdbd;
+    -fx-cursor: default;
+}
+
+/* ID selector: the status line */
+#statusLabel {
+    -fx-font-size: 14px;
+}
+.status-ok {
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+}
+.status-error {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+
+/* dark theme: descendant selectors, active when the root has the class "dark" */
+.dark {
+    -fx-background-color: #263238;
+}
+.dark .label {
+    -fx-text-fill: #eceff1;
+}
+.dark .title {
+    -fx-text-fill: #90caf9;
+}
+.dark .status-ok {
+    -fx-text-fill: #81c784;
+}
+.dark .status-error {
+    -fx-text-fill: #ef9a9a;
+}

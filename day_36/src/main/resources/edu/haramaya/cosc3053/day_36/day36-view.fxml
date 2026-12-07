@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:id="root" spacing="12" styleClass="root-box" stylesheets="@day36-style.css"
+      xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="edu.haramaya.cosc3053.day_36.Day36Controller">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label fx:id="titleLabel" text="CSS Styling Demo" styleClass="title"/>
+    <Label text="Enter your name:"/>
+    <TextField fx:id="nameField" promptText="Your name"/>
+
+    <HBox spacing="10">
+        <Button fx:id="validateButton" text="Validate" styleClass="primary" onAction="#onValidate"/>
+        <Button text="Toggle Theme" styleClass="secondary" onAction="#onToggleTheme"/>
+        <Button text="Locked" styleClass="secondary" disable="true"/>
+    </HBox>
+
+    <Label id="statusLabel" fx:id="statusLabel" text="Ready"/>
+</VBox>
